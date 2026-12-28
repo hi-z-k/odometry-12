@@ -1,0 +1,10 @@
+{
+  "run_id": "parking-baseline-full",
+  "sequence": "Leg-KILO Parking",
+  "configuration": "baseline",
+  "playback_rate": 0.75,
+  "rko_lio_release": "0.4.2-1noble.20261213.000416",
+  "rko_lio_upstream_commit": "4b46678ecc0fcbd7d651faa833c064e8d27c9c4e",
+  "est_frame": "velodyne",
+  "ref_frame": "velodyne"
+}

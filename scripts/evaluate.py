@@ -599,7 +599,7 @@ def build_metric_rows(
 
 def write_metrics_csv(output_path: Path, rows: list[tuple[str, str, str]]) -> None:
     with output_path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["metric", "value", "unit"])
         writer.writerows(rows)
 
