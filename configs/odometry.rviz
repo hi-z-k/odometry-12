@@ -1,0 +1,42 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Ground grid
+      Enabled: true
+      Cell Size: 2
+      Plane Cell Count: 80
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Local LiDAR map
+      Enabled: true
+      Color Transformer: AxisColor
+      Style: Points
+      Size (Pixels): 2
+      Topic:
+        Value: /rko_lio/local_map
+        Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/Path
+      Name: Estimated trajectory
+      Enabled: true
+      Color: 255; 161; 44
+      Line Style: Billboards
+      Line Width: 0.18
+      Topic:
+        Value: /experiment/path
+        Durability Policy: Transient Local
+  Global Options:
+    Background Color: 22; 31; 40
+    Fixed Frame: odom
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 45
+      Pitch: 1.15
+      Yaw: 0.85
+      Target Frame: velodyne
