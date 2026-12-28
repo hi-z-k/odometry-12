@@ -8,3 +8,8 @@
 /results/raw/
 __pycache__/
 /PRESENTATION_GUIDE.md
+
+/.venv/
+/poses.tum
+/metrics.csv
+/trajectory.pdf
